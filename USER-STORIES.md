@@ -48,7 +48,13 @@
 * Each have their own page:
  * LFG: user's can view different groups via looking for groups page, when you select a group, a page appears that contains the group's users listed with their respected stats and a join button.
  * VMG: Group view page renders a page that contains the group's users listed with their respected stats and a join button if you haven't joined a group.
- * CAG: Page to create your own group, each group has a name, members, and group banner.
+ * CAG: Page to create your own group, each group has a name and group banner.
+
+### In-depth Stats Tab:
+* User can travel to the stats page where they can see their games played, highest score, and average score per game mode.
+
+### In-depth Leader-board Tab:
+* Users can travel to the leader board page where they can see their total games played modes combined, highest score in all modes, and highest average scored mode compared to all players.
 
 ### General UI
 * Each page when have a "back" button to return the user to the previous page.
