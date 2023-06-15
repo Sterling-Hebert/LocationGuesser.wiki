@@ -3,7 +3,7 @@
 Location Guesser, a GeoGuesser clone, a player guesses the location based off a random Google street view photo.
 
 ## 1. Play tab
-* Logged in users can select the single player tab on the main menu.
+* Logged in users can select the Play tab on the main menu.
 * This redirects you to the game-mode selections of "Famous places", "World", and "United States".
 * Each selection begins their own game with their game-specific images.
 * Each are scored in their respected tables.
