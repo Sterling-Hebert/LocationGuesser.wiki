@@ -10,8 +10,8 @@ Location Guesser, a GeoGuesser clone, a player guesses the location based off a 
 
 ## 2. Social Groups
 * On the main page, there is a selection under the play tab called "Social".
-* On a separate page, users can create, join, leave, and delete groups.
-* Users can see other user's scores and country banner's once inside a group.
+* On a separate page, users can create, join, view, leave, and delete groups.
+* Users can see other user's scores, country banner's and group rankings once inside a group page.
 
 ## 3. Stats
 * On the main page, there is a selection under the social tab called "Statistics".
