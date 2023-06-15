@@ -43,6 +43,12 @@
 * Once the player finishes 5 round they'll be given an average round score and final score. This final score is what will be stored in the Scores table. 
 * After the score card, the user will see a pop-up asking whether they want to play again or go back to game modes.
 
+### In-depth Social tab:
+* User can travel to the social page where they can choose between 3 menu options: looking for group, view my group, and create a group.
+* Each have their own page:
+ * LFG: user's can view different groups via looking for groups page, when you select a group, a page appears that contains the group's users listed with their respected stats and a join button.
+ * VMG: Group view page renders a page that contains the group's users listed with their respected stats and a join button if you haven't joined a group.
+ * CAG: Page to create your own group, each group has a name, members, and group banner.
 
 ### General UI
 * Each page when have a "back" button to return the user to the previous page.
@@ -58,5 +64,7 @@
   * 4 pages total:
     * Create Group ("/social/groups/create")
     * View Groups ("/social/groups/explore")
-    * My Group ("/social/groups/my_group")
-    * My Group edit ("/social/groups/my_group/edit") (if you own said group)
+    * My Group ("/social/groups/my-group" || "/id")
+    * My Group edit ("/social/groups/my-group/edit" || "/id/edit") (if you own said group)
+ * Global Leader Board ("/global-board")
+ * Personal Stats ("/stats")
