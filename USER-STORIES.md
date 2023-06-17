@@ -38,7 +38,7 @@
 
 
 ### In-depth Play tab:
-* The play tab will house a separate page that holds the three game type container. The user then can click on the game mode they want to play. Once clicked, the game will start with round one. 
+* The play tab will house a separate page that holds the three game types container. The user then can click on the game mode they want to play. Once clicked, the game will start with round one. 
 * The game stays on round one until the player makes a guess, then they'll be moved to round two, and so on up to 5. (Thinking of adding a 1 minute timer to deter cheating.)
 * Once the player finishes 5 round they'll be given an average round score and final score. This final score is what will be stored in the Scores table. 
 * After the score card, the user will see a pop-up asking whether they want to play again or go back to game modes.
@@ -65,7 +65,7 @@
   * The different game mode pages: 
     * World game: ("/modes/world")
     * United States game: ("/modes/united-states")
-    * Random game: ("/modes/random")
+    * Famous Places game: ("/modes/famous-places")
  * Social ("/social")
   * 4 pages total:
     * Create Group ("/social/groups/create")
