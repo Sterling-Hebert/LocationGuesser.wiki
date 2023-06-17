@@ -343,3 +343,39 @@ User can create game based on the modes.
 }
 ```
 
+### Create Social Group
+
+User can create groups.
+
+- Require Authentication: True
+- Request
+
+  - Method: POST
+  - URL: /api/social/create
+  - Headers:
+    - Content-Type: application/json
+  -Body: 
+```json 
+{
+ "group_banner": "img.url",
+ "group_name": "Sterls Group"
+}
+```
+  - Successful response Body:
+```json
+{
+"id": 200,
+"group_owner_id": 4
+"group_banner": "image.url",
+"group_name": "Sterls Group",
+"created_at": "2023-10-11",
+"updated_at": "2023-10-11",
+}
+```
+ - Unsuccessful response Body:
+```json
+{
+"group_banner": "image must end in url",
+"group_name": "group name taken",
+}
+```
