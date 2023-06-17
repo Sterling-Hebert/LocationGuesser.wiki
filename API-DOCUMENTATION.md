@@ -388,6 +388,15 @@ User can create game based on the modes.
 }
 
 ```
+### Game place Guess
+
+User can edit their guess at any moment in a round.
+
+- Method: PUT
+  - URL: /api/modes/united-states
+  - Headers:
+    - Content-Type: application/json
+  - Body: none
 
 ### Game cancel
 
@@ -406,8 +415,7 @@ User can cancel game in any round.
 
 ```json 
 "message": "Game canceled. No scores sent to backend"
-
-
+```
 
 ### Create Social Group
 
