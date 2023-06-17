@@ -389,6 +389,26 @@ User can create game based on the modes.
 
 ```
 
+### Game cancel
+
+User can cancel game in any round.
+
+- require Authentication: True
+- Request:
+
+  - Method: Delete
+  - URL: /api/modes/united-states
+  - Headers:
+    - Content-Type: application/json
+  - Body: none
+
+- Successful response Body:
+
+```json 
+"message": "Game canceled. No scores sent to backend"
+
+
+
 ### Create Social Group
 
 User can create groups.
@@ -569,6 +589,32 @@ User can create groups.
 {
 "groupBanner": "image must be an url",
 "groupName": "group name taken",
+}
+```
+
+### Delete Social Group
+
+User can create groups.
+
+- Require Authentication: True
+- Must be Owner
+- Request
+
+  - Method: PUT
+  - URL: /api/social/my-group/edit
+  - Headers:
+    - Content-Type: application/json
+  -Body: 
+  - Successful response Body:
+```json
+{
+"message": "Group has been deleted."
+}
+```
+ - Send twice to confirm successful response Body:
+```json
+{
+"message": "Group was not found"
 }
 ```
 
