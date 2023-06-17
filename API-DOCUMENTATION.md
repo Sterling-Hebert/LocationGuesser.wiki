@@ -276,6 +276,7 @@ User can create game based on the modes.
 
   - Successful response Body:
 ```json
+"game":
 {
 "id": 200,
 "userId": 2,
@@ -298,6 +299,7 @@ User can create game based on the modes.
     - Content-Type: application/json
   -Body: 
 ```json 
+"game":
 {
 "gameMode": "Famous Places"
 }
@@ -327,6 +329,7 @@ User can create game based on the modes.
     - Content-Type: application/json
   -Body: 
 ```json 
+"game":
 {
 "gameMode": "United States"
 }
@@ -341,6 +344,46 @@ User can create game based on the modes.
 "createdAt": "2023-10-11",
 "updatedAt": "2023-10-11",
 }
+```
+
+### Finished game post
+
+- Post to the backend after a game is complete.
+
+- Require Authentication: True
+- Request
+
+  - Method: POST
+  - URL: /api/modes/united-states || /world || /famous-places
+  - Headers:
+    - Content-Type: application/json
+  -Body: 
+
+```json
+"game": 
+{
+ "gameMode": "World",
+ "finalScore": 1013
+ "roundScores":
+  [
+    1:{
+        "score": 300,
+      },
+    2:{
+         "score": 310,
+      },
+    3:{
+         "score": 100,
+       },
+    4:{
+         "score": 200,
+       },
+    5:{
+         "score": 103,
+       },
+ ]
+}
+
 ```
 
 ### Create Social Group
