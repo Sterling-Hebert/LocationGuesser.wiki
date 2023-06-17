@@ -366,7 +366,7 @@ User can create groups.
 {
 "id": 200,
 "group_owner_id": 4
-"group_banner": "image.url",
+"group_banner": "image url",
 "group_name": "Sterls Group",
 "created_at": "2023-10-11",
 "updated_at": "2023-10-11",
@@ -375,7 +375,92 @@ User can create groups.
  - Unsuccessful response Body:
 ```json
 {
-"group_banner": "image must end in url",
+"group_banner": "image must be an url",
 "group_name": "group name taken",
 }
 ```
+
+### View Groups
+
+User can other groups.
+
+- Require Authentication: True
+- Request
+
+  - Method: GET
+  - URL: /api/social/explore
+  - Headers:
+    - Content-Type: application/json
+  -Body: 
+
+Successful Response:
+``` json 
+groups: {
+[
+{
+ "group_banner": "img.url",
+ "group_name": "Sterls Group"
+},
+{
+ "group_banner": "img.url",
+ "group_name": "Windy's Group"
+},
+{
+ "group_banner": "img.url",
+ "group_name": "Bob's Group"
+} 
+]
+}
+```
+
+Unsuccessful Response:
+
+```json
+{
+"message": "No groups available"
+}
+
+### View Your Group
+
+User can view their group.
+
+- Require Authentication: True
+- Request
+
+  - Method: GET
+  - URL: /api/social/my-group
+  - Headers:
+    - Content-Type: application/json
+  -Body: 
+
+Successful Response:
+``` json 
+groups:
+ {
+[
+{
+ "group_banner": "img.url",
+ "group_name": "Sterls Group"
+ "group_memebers_count": 34,
+ "group_ranking":{
+{
+  "1": "SterlingHeb",
+  "highScore": 2456,
+  "AverageScore": 2100
+},
+ {
+  "2": "Joe",
+  "highScore": 2436,
+  "AverageScore": 2000
+},
+]
+}
+```
+
+Unsuccessful Response:
+
+```json
+{
+"message": "No groups available"
+}
+
