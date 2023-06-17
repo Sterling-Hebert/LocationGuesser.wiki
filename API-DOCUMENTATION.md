@@ -234,5 +234,112 @@ user's information.
     }
     ```
 
+### View Game modes
+- Require Authentication: True
+- Request
 
+  - Method: GET
+  - URL: /api/modes
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+```json
+{
+[{
+"mode": "World",
+},
+{
+"mode": "Famous Places",
+},
+{
+"mode": "United States",
+}]
+}
+```
+### Create World Game
+
+User can create game based on the modes.
+
+- Require Authentication: True
+- Request
+
+  - Method: POST
+  - URL: /api/modes/world
+  - Headers:
+    - Content-Type: application/json
+  -Body: 
+```json 
+{
+"game_mode": "World"
+}
+```
+
+  - Successful response Body:
+```json
+{
+"id": 200,
+"user_id": 2,
+"game_mode": "World",
+"created_at": "2023-10-11",
+"updated_at": "2023-10-11",
+}
+```
+
+### Create Famous Places Game
+
+User can create game based on the modes.
+
+- Require Authentication: True
+- Request
+
+  - Method: POST
+  - URL: /api/modes/famous-places
+  - Headers:
+    - Content-Type: application/json
+  -Body: 
+```json 
+{
+"game_mode": "Famous Places"
+}
+```
+
+  - Successful response Body:
+```json
+{
+"id": 200,
+"user_id": 2,
+"game_mode": "Famous Places",
+"created_at": "2023-10-11",
+"updated_at": "2023-10-11",
+}
+```
+
+### Create United States Game
+
+User can create game based on the modes.
+
+- Require Authentication: True
+- Request
+
+  - Method: POST
+  - URL: /api/modes/united-states
+  - Headers:
+    - Content-Type: application/json
+  -Body: 
+```json 
+{
+"game_mode": "United States"
+}
+```
+
+  - Successful response Body:
+```json
+{
+"id": 200,
+"user_id": 2,
+"game_mode": "United States",
+"created_at": "2023-10-11",
+"updated_at": "2023-10-11",
+}
+```
 
