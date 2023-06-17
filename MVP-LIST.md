@@ -16,6 +16,7 @@ Location Guesser, a GeoGuesser clone, a player guesses the location based off a 
 ## 3. Stats
 * On the main page, there is a selection under the social tab called "Statistics".
 * This show your stats on a separate page; on every game mode with the following criteria: highest scores, games played, average score.
+* Users can choose to reset their stats at any time.
 
 ## 4. Leaderboards
 * On the main page, there is a selection under the stats tab called "Leader Boards".
