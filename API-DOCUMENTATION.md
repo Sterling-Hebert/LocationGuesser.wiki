@@ -64,9 +64,9 @@ Returns the information about the current user that is logged in.
         "id": 1,
         "email": "john.smith@gmail.com",
         "username": "JohnSmith",
-        "profile_picture" : "profilepic.url",
-        "country_banner" : United States,
-        "group_id": 1
+        "profilePicture" : "profilePicUrl",
+        "countryBanner" : "United States",
+        "groupId": 1
       }
     }
     ```
@@ -229,7 +229,7 @@ user's information.
       "errors": {
         "email": "Invalid email",
         "username": "Username is required",
-        "country_banner": "Country Banner is required"
+        "countryBanner": "Country Banner is required"
       }
     }
     ```
@@ -270,7 +270,7 @@ User can create game based on the modes.
   -Body: 
 ```json 
 {
-"game_mode": "World"
+"gameMode": "World"
 }
 ```
 
@@ -278,10 +278,10 @@ User can create game based on the modes.
 ```json
 {
 "id": 200,
-"user_id": 2,
-"game_mode": "World",
-"created_at": "2023-10-11",
-"updated_at": "2023-10-11",
+"userId": 2,
+"gameMode": "World",
+"createdAt": "2023-10-11",
+"updatedAt": "2023-10-11",
 }
 ```
 
@@ -299,7 +299,7 @@ User can create game based on the modes.
   -Body: 
 ```json 
 {
-"game_mode": "Famous Places"
+"gameMode": "Famous Places"
 }
 ```
 
@@ -307,10 +307,10 @@ User can create game based on the modes.
 ```json
 {
 "id": 200,
-"user_id": 2,
-"game_mode": "Famous Places",
-"created_at": "2023-10-11",
-"updated_at": "2023-10-11",
+"userId": 2,
+"gameMode": "Famous Places",
+"createdAt": "2023-10-11",
+"updatedAt": "2023-10-11",
 }
 ```
 
@@ -328,7 +328,7 @@ User can create game based on the modes.
   -Body: 
 ```json 
 {
-"game_mode": "United States"
+"gameMode": "United States"
 }
 ```
 
@@ -336,10 +336,10 @@ User can create game based on the modes.
 ```json
 {
 "id": 200,
-"user_id": 2,
-"game_mode": "United States",
-"created_at": "2023-10-11",
-"updated_at": "2023-10-11",
+"userId": 2,
+"gameMode": "United States",
+"createdAt": "2023-10-11",
+"updatedAt": "2023-10-11",
 }
 ```
 
@@ -357,26 +357,26 @@ User can create groups.
   -Body: 
 ```json 
 {
- "group_banner": "img.url",
- "group_name": "Sterls Group"
+ "groupBanner": "img.url",
+ "groupName": "Sterls Group"
 }
 ```
   - Successful response Body:
 ```json
 {
 "id": 200,
-"group_owner_id": 4
-"group_banner": "image url",
-"group_name": "Sterls Group",
-"created_at": "2023-10-11",
-"updated_at": "2023-10-11",
+"groupOwnerId": 4
+"groupBanner": "image url",
+"groupName": "Sterls Group",
+"createdAt": "2023-10-11",
+"updatedAt": "2023-10-11",
 }
 ```
  - Unsuccessful response Body:
 ```json
 {
-"group_banner": "image must be an url",
-"group_name": "group name taken",
+"groupBanner": "image must be an url",
+"groupName": "group name taken",
 }
 ```
 
@@ -395,19 +395,19 @@ User can other groups.
 
 Successful Response:
 ``` json 
-groups: {
+"groups" : {
 [
 {
- "group_banner": "img.url",
- "group_name": "Sterls Group"
+ "groupBanner": "img.url",
+ "groupName": "Sterls Group"
 },
 {
- "group_banner": "img.url",
- "group_name": "Windy's Group"
+ "groupBanner": "img.url",
+ "groupName": "Windy's Group"
 },
 {
- "group_banner": "img.url",
- "group_name": "Bob's Group"
+ "groupBanner": "img.url",
+ "groupName": "Bob's Group"
 } 
 ]
 }
@@ -419,6 +419,7 @@ Unsuccessful Response:
 {
 "message": "No groups available"
 }
+```
 
 ### View Your Group
 
@@ -435,32 +436,176 @@ User can view their group.
 
 Successful Response:
 ``` json 
-groups:
+
+"group":
  {
-[
-{
- "group_banner": "img.url",
- "group_name": "Sterls Group"
- "group_memebers_count": 34,
- "group_ranking":{
-{
+  [
+   {
+ "groupBanner": "img.url",
+ "groupName": "Sterls Group"
+ "memeberCount": 34,
+ "groupRanking":{
+  {
   "1": "SterlingHeb",
   "highScore": 2456,
   "AverageScore": 2100
-},
- {
+   },
+   {
   "2": "Joe",
   "highScore": 2436,
   "AverageScore": 2000
+    }
+                 }
+   }
+  ]
+}
+```
+
+-Unsuccessful Response:
+``` json 
+{
+"group":
+ {
+"message": "Group doesn't exist"
+}
+```
+
+-Unsuccessful Response:
+``` json 
+{
+"group":
+ {
+[
+{
+ "groupBanner": "img.url",
+ "groupName": "Sterls Group"
+ "memebersCount": 0,
+ "groupRanking":{
+ "message": "No memebers available"
+}
+}
+]
+}
+```
+
+### Edit Social Group
+
+User can create groups.
+
+- Require Authentication: True
+- Must be Owner
+- Request
+
+  - Method: PUT
+  - URL: /api/social/my-group/edit
+  - Headers:
+    - Content-Type: application/json
+  -Body: 
+```json 
+{
+ "groupBanner": "img.url",
+ "groupName": "Edited Sterls Group"
+}
+```
+  - Successful response Body:
+```json
+{
+"id": 200,
+"groupOwnerId": 4
+"groupBanner": "image url",
+"groupName": "Edited Sterls Group",
+"createdAt": "2023-9-11",
+"updatedAt": "2023-10-11",
+}
+```
+ - Unsuccessful response Body:
+```json
+{
+"groupBanner": "image must be an url",
+"groupName": "group name taken",
+}
+```
+
+### Personal Stats
+
+- User can view their own stats on every game mode
+
+- Require Authentication: True
+- Request
+
+  - Method: GET
+  - URL: /api/stats
+  - Headers:
+    - Content-Type: application/json
+  - Successful Body: 
+```json
+"stats":
+[
+"World":{
+"GamesPlayed": 23,
+"AvgScore": 1940,
+"HighestScore": 2100
+},
+"Famous Places":{
+"GamesPlayed": 13,
+"AvgScore": 2140,
+"HighestScore": 2200
+},
+"United States":{
+"GamesPlayed": 12,
+"AvgScore": 1930,
+"HighestScore": 2000
+},
+]
+```
+
+Unsuccessful response:
+
+```json 
+"message": "User needs to play every game-mode at least once."
+```
+
+### Global Stats
+
+- Users can view leaderboard rankings
+
+- Require Authentication: True
+- Request
+  - Method: GET
+  - URL: /api/global-board
+  - Headers:
+    - Content-Type: application/json
+  - Successful Body: 
+```json
+"globalStats":
+{
+[
+"1":{
+"Username": "Joes"
+"totalGamesPlayed": 213,
+"AvgScore": 2450,
+"HighestScore": 2500
+},
+"2":{
+"Username": "Bobby"
+"totalGamesPlayed": 203,
+"AvgScore": 2350,
+"HighestScore": 2500
+},
+"3":{
+"Username": "JoesMama"
+"totalGamesPlayed": 113,
+"AvgScore": 2150,
+"HighestScore": 2300
 },
 ]
 }
 ```
 
-Unsuccessful Response:
+Unsuccessful response:
 
-```json
-{
-"message": "No groups available"
-}
+```json 
+"message": "More users need to compete."
+```
+
 
