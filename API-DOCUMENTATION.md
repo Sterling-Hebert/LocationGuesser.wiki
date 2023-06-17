@@ -366,6 +366,7 @@ User can create game based on the modes.
  "finalScore": 1013
  "roundScores":
   [
+   {
     1:{
         "score": 300,
       },
@@ -381,6 +382,8 @@ User can create game based on the modes.
     5:{
          "score": 103,
        },
+
+   }
  ]
 }
 
