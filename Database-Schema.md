@@ -1,1 +1,2 @@
-[DB Schema:](https://dbdiagram.io/d/63912047bae3ed7c454574f6)
+
+![image](https://github.com/Sterling-Hebert/LocationGuesser/assets/60053292/cad24218-b44d-4772-b6fe-02ec778be6ad)
