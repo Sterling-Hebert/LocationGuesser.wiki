@@ -1,9 +1,19 @@
 ![%2Flanding@1x](https://github.com/Sterling-Hebert/LocationGuesser/assets/60053292/6fb8a006-bcd9-41fa-b21b-09e699268577)
+***
 ![%2FMain-Menu@1x](https://github.com/Sterling-Hebert/LocationGuesser/assets/60053292/88a6f5b2-1cfd-4de0-a283-9071b87fd748)
+***
+![modes@1x](https://github.com/Sterling-Hebert/LocationGuesser/assets/60053292/498ff2e2-def4-49db-a871-9f072ff34faf)
+***
 ![%2Fmodes%2Fworld %7C%7C famous %7C%7C united states@1x](https://github.com/Sterling-Hebert/LocationGuesser/assets/60053292/282f2528-7374-49e8-ad61-c845107e81df)
+***
 ![%2Fsocial@1x](https://github.com/Sterling-Hebert/LocationGuesser/assets/60053292/7f734deb-0048-4ffa-9425-b4b846a5ad64)
+***
 ![%2Fsocial%2Fgroups%2Fexplore@1x](https://github.com/Sterling-Hebert/LocationGuesser/assets/60053292/32b783d4-fd60-4cb3-88dd-a98030c80a51)
+***
 ![%2Fsocial%2Fgroups%2Fcreate@1x](https://github.com/Sterling-Hebert/LocationGuesser/assets/60053292/5f18bf6e-0905-49da-9830-87eba8e78919)
+***
 ![%2Fsocial%2Fgroups%2Fmy-group%2Fedit@1x](https://github.com/Sterling-Hebert/LocationGuesser/assets/60053292/f480c97a-e829-480e-b9f9-457917c5e591)
+***
 ![%2Fstats@1x](https://github.com/Sterling-Hebert/LocationGuesser/assets/60053292/7dbfaa6d-2fde-45ea-8def-bdfdc819b61e)
+***
 ![%2Fgloabl-boards@1x](https://github.com/Sterling-Hebert/LocationGuesser/assets/60053292/f0e411b3-db1f-4057-85a8-2a097f8bcf33)
